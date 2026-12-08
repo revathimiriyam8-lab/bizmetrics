@@ -58,6 +58,7 @@ export interface ValidationIssue {
   count?: number;
 }
 
+/** Dataset-wide validation summary and detected quality issues. */
 export interface ValidationReport {
   valid: boolean;
   rowCount: number;
