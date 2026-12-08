@@ -628,6 +628,7 @@ function addMonthsToYm(ym: string, offset: number): string {
   return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}`;
 }
 
+/** Computes OLS regression, moving average, and Holt smoothing forecasts. */
 export function computeForecast(
   monthly: MonthlyBucket[],
   metric: 'revenue' | 'profit' | 'units',
