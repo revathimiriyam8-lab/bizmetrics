@@ -889,6 +889,7 @@ export function groupAggregate(
 }
 
 // Formatting helpers
+/** Formats a numeric value as USD currency with optional compact notation. */
 export function formatCurrency(value: number, compact = false): string {
   if (!Number.isFinite(value)) return '$0';
   if (compact) {
