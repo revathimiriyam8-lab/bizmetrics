@@ -214,6 +214,7 @@ export interface GroupBreakdown {
   sharePct: number;
 }
 
+/** Groups dataset rows by a categorical dimension and computes totals. */
 export function groupByField(rows: DataRow[], dataset: Dataset, fieldName: string | null): GroupBreakdown[] {
   if (!fieldName) return [];
   const map = new Map<string, GroupBreakdown>();
