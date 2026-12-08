@@ -533,6 +533,7 @@ export function cleanRemoveDuplicates(rows: DataRow[], subsetColumns?: string[])
 
 export type MissingStrategy = 'drop' | 'mean' | 'median' | 'mode' | 'zero' | 'custom';
 
+/** Imputes or drops rows with missing values in the specified column. */
 export function cleanHandleMissing(
   rows: DataRow[],
   column: string,
