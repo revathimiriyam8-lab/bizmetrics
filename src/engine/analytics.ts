@@ -288,6 +288,7 @@ export interface FinancialAnalysis {
   }>;
 }
 
+/** Computes break-even, contribution margin, and cash-flow metrics. */
 export function computeFinancialAnalysis(dataset: Dataset, fixedCostShare = 0.35): FinancialAnalysis {
   const exec = computeExecutiveSummary(dataset);
   const fixedCosts = exec.totalExpenses * fixedCostShare;
