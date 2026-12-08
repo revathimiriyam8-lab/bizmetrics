@@ -97,6 +97,7 @@ export function inferColumnType(rows: DataRow[], colName: string): ColumnType {
   return 'string';
 }
 
+/** Infers semantic business roles from column headers and types. */
 export function autoDetectMappings(columns: Array<{ name: string; type: ColumnType }>): RoleMapping {
   const mapping: RoleMapping = {
     date: null,
