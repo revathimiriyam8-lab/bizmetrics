@@ -25,5 +25,6 @@
     "allowImportingTsExtensions": true,
     "noEmit": true
   },
+  // Build output exclusions
   "exclude": ["dist"]
 }
