@@ -1,3 +1,4 @@
+/** Primitive data type inferred or assigned to a dataset column. */
 export type ColumnType = 'string' | 'number' | 'date' | 'boolean';
 
 export type SemanticRole =
