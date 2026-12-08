@@ -25,6 +25,7 @@ const ROLE_PATTERNS: Array<{ role: Exclude<SemanticRole, 'none'>; patterns: RegE
   { role: 'channel', patterns: [/channel/i, /source/i, /medium/i] },
 ];
 
+/** Returns true when a cell value is null, undefined, or blank. */
 export function isMissing(val: CellValue | undefined): boolean {
   if (val === null || val === undefined) return true;
   if (typeof val === 'number') return Number.isNaN(val);
