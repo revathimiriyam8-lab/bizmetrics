@@ -1,6 +1,7 @@
 import { AggregationType, DataRow, Dataset } from '../types/bizmetrics';
 import { isMissing, parseNumeric, toYearMonth } from './dataframe';
 
+/** Aggregated monthly financial and volume metrics. */
 export interface MonthlyBucket {
   period: string; // YYYY-MM
   label: string; // e.g., Jan 2025
