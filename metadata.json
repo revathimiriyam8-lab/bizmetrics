@@ -3,5 +3,6 @@
   "description": "Local-first business intelligence and analytics platform for CSV/JSON analysis, data cleaning, sales, financial, customer analytics, statistical forecasting, custom dashboards, and PDF/CSV reporting.",
   "requestFramePermissions": [],
   "majorCapabilities": [],
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "category": "business-intelligence"
 }
