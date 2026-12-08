@@ -72,6 +72,7 @@ export function getRowMetrics(row: DataRow, dataset: Dataset) {
   return { revenue, expenses, profit, units, budget, ym };
 }
 
+/** Computes executive KPIs, monthly/annual series, and YoY growth. */
 export function computeExecutiveSummary(dataset: Dataset): ExecutiveSummary {
   const monthlyMap = new Map<string, MonthlyBucket>();
   let totalRevenue = 0;
