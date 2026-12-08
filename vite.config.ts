@@ -29,6 +29,7 @@ export default defineConfig(() => {
         },
       },
     ],
+    // Path aliases and dev server options
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
