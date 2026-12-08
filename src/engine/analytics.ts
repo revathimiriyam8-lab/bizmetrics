@@ -389,6 +389,7 @@ function periodDiffMonths(a: string, b: string): number {
   return (yb - ya) * 12 + (mb - ma);
 }
 
+/** Computes RFM segments, repeat rate, retention curve, and CLV. */
 export function computeCustomerAnalytics(dataset: Dataset): CustomerAnalyticsResult {
   const custCol = dataset.mappings.customer;
   if (!custCol) {
