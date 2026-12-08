@@ -230,6 +230,7 @@ export function normalizeRowsByType(rows: DataRow[], columns: ColumnMeta[]): Dat
   });
 }
 
+/** Builds a normalized Dataset object with inferred schema and mappings. */
 export function buildDatasetFromRows(
   name: string,
   rawRows: DataRow[],
