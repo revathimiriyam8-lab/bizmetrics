@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+/* Design tokens: typography and warm editorial palette */
 @theme {
   --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
