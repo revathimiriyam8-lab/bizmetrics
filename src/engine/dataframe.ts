@@ -272,6 +272,7 @@ export function detectDuplicates(rows: DataRow[], subsetColumns?: string[]): num
   return dupIndices;
 }
 
+/** Validates parsed rows for missing values, duplicates, and schema readiness. */
 export function validateRows(rows: DataRow[]): ValidationReport {
   const issues: ValidationIssue[] = [];
 
