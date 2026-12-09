@@ -15,6 +15,7 @@ import { downloadTextFile } from '../engine/dataframe';
 import { Dataset, SavedReport } from '../types/bizmetrics';
 import { CHART_COLORS, ChartCanvas } from '../components/ChartCanvas';
 
+/** Props for ReportStudioModule. */
 interface ReportStudioModuleProps {
   dataset: Dataset;
   reports: SavedReport[];
