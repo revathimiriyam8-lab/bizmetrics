@@ -328,3 +328,4 @@ export const FinancialAnalyticsModule: React.FC<FinancialAnalyticsModuleProps> =
     </div>
   );
 };
+// End of FinancialAnalyticsModule
