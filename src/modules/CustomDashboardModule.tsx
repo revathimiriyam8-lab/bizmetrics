@@ -22,6 +22,7 @@ import {
 } from '../types/bizmetrics';
 import { CHART_COLORS, ChartCanvas } from '../components/ChartCanvas';
 
+/** Props for CustomDashboardModule. */
 interface CustomDashboardModuleProps {
   datasets: Dataset[];
   dashboards: SavedDashboard[];
