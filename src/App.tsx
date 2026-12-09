@@ -77,6 +77,7 @@ const NAV_GROUPS: NavGroup[] = [
   },
 ];
 
+/** Root BizMetrics application shell, workspace state, and module router. */
 export default function App() {
   const [workspace, setWorkspace] = useState<WorkspaceState>(() => loadWorkspaceFromStorage());
   const [activeModule, setActiveModule] = useState<ModuleId>('landing');
