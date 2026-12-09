@@ -6,6 +6,7 @@ interface ErrorBoundaryState {
   message: string;
 }
 
+/** Top-level React error boundary with local storage recovery action. */
 export class ErrorBoundary extends React.Component<
   { children: React.ReactNode },
   ErrorBoundaryState
