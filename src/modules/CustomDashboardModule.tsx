@@ -303,6 +303,7 @@ export const CustomDashboardModule: React.FC<CustomDashboardModuleProps> = ({
     setSavedToast(`Created dashboard "${title}".`);
   };
 
+  // Widget management and persistence handlers
   const handleAddWidget = (e: React.FormEvent) => {
     e.preventDefault();
     if (!activeDash || !selectedDs) return;
