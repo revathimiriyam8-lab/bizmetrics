@@ -11,6 +11,7 @@ export interface TableColumn<T> {
   sortValue?: (row: T) => string | number;
 }
 
+/** Props for the DataTable component. */
 interface DataTableProps<T extends Record<string, unknown>> {
   columns: TableColumn<T>[];
   rows: T[];
