@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowDownRight, ArrowUpRight, Minus } from 'lucide-react';
 
+/** Descriptor for a single KPI tile in MetricStrip. */
 export interface KpiItem {
   label: string;
   value: string;
