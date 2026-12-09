@@ -780,6 +780,7 @@ export function cleanTransformColumn(
   };
 }
 
+/** Serializes a Dataset into an RFC-4180 compliant CSV string. */
 export function exportDatasetToCsv(dataset: Dataset): string {
   const fields = dataset.columns.map((c) => c.name);
   return Papa.unparse({
