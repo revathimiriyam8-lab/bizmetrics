@@ -47,6 +47,7 @@ const SAMPLE_CSV_TEMPLATE = `order_date,customer_name,region,category,product,un
 2026-03-14,Meridian Supply Co.,North America,Cloud Subscriptions,Treasury Analytics Pro,5,10500,3360,9800
 2026-03-27,Lindenberg Textiles,Europe,Support Contracts,Priority SLA Retainer,6,5880,1850,5600`;
 
+/** Local CSV/JSON file upload, validation, and semantic role mapper. */
 export const DataImportModule: React.FC<DataImportModuleProps> = ({ onImportDataset }) => {
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const [inputMode, setInputMode] = useState<'file' | 'paste'>('file');
