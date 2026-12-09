@@ -38,6 +38,7 @@ const ROLE_LABELS: Array<{ key: keyof RoleMapping; label: string; hint: string }
   { key: 'channel', label: 'Sales Channel', hint: 'Optional channel attribute' },
 ];
 
+/** Downloadable sample CSV template for quick import testing. */
 const SAMPLE_CSV_TEMPLATE = `order_date,customer_name,region,category,product,units_sold,revenue,expenses,budget_target
 2026-01-12,Meridian Supply Co.,North America,Cloud Subscriptions,Core Ledger Suite,4,5800,2100,5500
 2026-01-19,Lindenberg Textiles,Europe,Analytics Modules,Demand Modeler,3,4950,1890,5200
