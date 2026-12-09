@@ -86,6 +86,7 @@ export const ExecutiveDashboardModule: React.FC<ExecutiveDashboardModuleProps> =
     ];
   }, [summary]);
 
+  // Executive chart configurations and comparison mode
   const primaryChartConfig = useMemo<ChartConfiguration<'bar' | 'line'>>(() => {
     if (comparisonMode === 'annual' && summary.annual.length > 0) {
       return {
