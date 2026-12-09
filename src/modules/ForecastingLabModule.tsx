@@ -17,6 +17,7 @@ interface ForecastingLabModuleProps {
   dataset: Dataset;
 }
 
+/** Statistical forecasting lab with OLS, moving average, and Holt models. */
 export const ForecastingLabModule: React.FC<ForecastingLabModuleProps> = ({ dataset }) => {
   const [metric, setMetric] = useState<'revenue' | 'profit' | 'units'>('revenue');
   const [horizon, setHorizon] = useState<number>(6);
