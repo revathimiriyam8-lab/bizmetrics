@@ -23,6 +23,7 @@ interface DataImportModuleProps {
   onImportDataset: (dataset: Dataset, goToCleaning?: boolean) => void;
 }
 
+/** Human-readable semantic role labels and hints for column mapping. */
 const ROLE_LABELS: Array<{ key: keyof RoleMapping; label: string; hint: string }> = [
   { key: 'date', label: 'Transaction Date', hint: 'Required for trends & forecasting' },
   { key: 'revenue', label: 'Revenue / Sales', hint: 'Primary monetary metric' },
