@@ -166,6 +166,7 @@ export function createPrimarySampleDataset(): Dataset {
   );
 }
 
+/** Generates a noisy sample dataset for testing Data Cleaning workflows. */
 export function createMessySampleDataset(): Dataset {
   const base = createPrimarySampleDataset();
   const subset = base.rows.slice(0, 60).map((r) => ({ ...r }));
