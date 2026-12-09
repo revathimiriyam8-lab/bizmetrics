@@ -34,6 +34,7 @@ import { CustomDashboardModule } from './modules/CustomDashboardModule';
 import { ReportStudioModule } from './modules/ReportStudioModule';
 import { DatasetWorkspaceModule } from './modules/DatasetWorkspaceModule';
 
+/** Sidebar navigation group configuration. */
 interface NavGroup {
   label: string;
   items: Array<{
