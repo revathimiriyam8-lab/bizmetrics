@@ -418,3 +418,4 @@ export const SalesAnalyticsModule: React.FC<SalesAnalyticsModuleProps> = ({ data
     </div>
   );
 };
+// End of SalesAnalyticsModule
