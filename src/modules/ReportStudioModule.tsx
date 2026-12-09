@@ -33,6 +33,7 @@ const METRIC_OPTIONS = [
   { id: 'customer', label: 'Repeat Rate & Est. CLV' },
 ];
 
+/** Selectable charts for executive PDF and CSV exports. */
 const CHART_OPTIONS = [
   { id: 'trajectory', label: 'Revenue & Profit Trajectory' },
   { id: 'category', label: 'Sales by Category' },
