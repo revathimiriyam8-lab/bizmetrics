@@ -16,6 +16,7 @@ interface FinancialAnalyticsModuleProps {
   dataset: Dataset;
 }
 
+/** Break-even analysis, cost structure, and budget variance module. */
 export const FinancialAnalyticsModule: React.FC<FinancialAnalyticsModuleProps> = ({ dataset }) => {
   const [fixedCostSharePct, setFixedCostSharePct] = useState<number>(35);
 
