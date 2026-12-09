@@ -171,6 +171,7 @@ export function loadWorkspaceFromStorage(): WorkspaceState {
   }
 }
 
+/** Serializes and persists the workspace state to localStorage. */
 export function saveWorkspaceToStorage(state: WorkspaceState): { ok: boolean; error?: string } {
   try {
     localStorage.setItem(STORAGE_KEYS.DATASETS, JSON.stringify(state.datasets));
