@@ -1,5 +1,6 @@
 import React from 'react';
 
+/** Internal error boundary state. */
 interface ErrorBoundaryState {
   hasError: boolean;
   message: string;
