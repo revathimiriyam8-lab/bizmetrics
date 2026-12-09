@@ -246,6 +246,7 @@ const WidgetCard: React.FC<{
   );
 };
 
+/** Interactive custom dashboard builder persisted to local storage. */
 export const CustomDashboardModule: React.FC<CustomDashboardModuleProps> = ({
   datasets,
   dashboards,
