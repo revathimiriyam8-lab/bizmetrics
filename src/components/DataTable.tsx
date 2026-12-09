@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { ArrowDown, ArrowUp, ChevronLeft, ChevronRight, Search } from 'lucide-react';
 
+/** Column definition for the sortable, paginated DataTable component. */
 export interface TableColumn<T> {
   key: string;
   label: string;
