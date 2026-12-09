@@ -42,6 +42,7 @@ type CleaningTab =
   | 'sort'
   | 'transform';
 
+/** Interactive data cleaning studio with undo history and audit log. */
 export const DataCleaningModule: React.FC<DataCleaningModuleProps> = ({
   dataset,
   onUpdateDataset,
