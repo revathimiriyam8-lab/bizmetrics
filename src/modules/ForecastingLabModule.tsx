@@ -174,6 +174,7 @@ export const ForecastingLabModule: React.FC<ForecastingLabModuleProps> = ({ data
     };
   }, [forecast.points, showMA, showExp, showReg, showBounds, maWindow, isCurrency]);
 
+  // Forecast horizon, smoothing, and scenario parameters
   const scenarioPoints = useMemo(() => forecast.points.filter((p) => p.isForecast), [forecast.points]);
 
   const scenarioConfig = useMemo<ChartConfiguration<'bar'>>(
