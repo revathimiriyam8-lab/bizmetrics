@@ -29,6 +29,7 @@ interface CustomDashboardModuleProps {
   onSaveDashboards: (next: SavedDashboard[]) => void;
 }
 
+/** Widget color palette mapping. */
 const COLOR_MAP = {
   emerald: { primary: CHART_COLORS.emerald, fill: CHART_COLORS.emeraldFill, text: 'text-[#146C53]' },
   purple: { primary: CHART_COLORS.purple, fill: CHART_COLORS.purpleFill, text: 'text-[#6B5B8C]' },
