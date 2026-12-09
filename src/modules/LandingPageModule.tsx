@@ -31,6 +31,7 @@ interface LandingPageModuleProps {
   onNavigate: (mod: ModuleId) => void;
 }
 
+/** Directory of analytical modules displayed on the landing page. */
 const MODULE_DIRECTORY: Array<{
   id: ModuleId;
   index: string;
