@@ -625,6 +625,7 @@ export function cleanRenameColumn(rows: DataRow[], oldName: string, newName: str
   };
 }
 
+/** Casts values in a column to a target primitive ColumnType. */
 export function cleanChangeType(rows: DataRow[], column: string, targetType: ColumnType) {
   let converted = 0;
   const nextRows = rows.map((r) => {
