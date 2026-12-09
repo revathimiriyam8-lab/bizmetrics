@@ -24,6 +24,7 @@ import {
 import { Dataset, ModuleId } from '../types/bizmetrics';
 import { CHART_COLORS, ChartCanvas } from '../components/ChartCanvas';
 
+/** Props for LandingPageModule. */
 interface LandingPageModuleProps {
   dataset: Dataset;
   datasetCount: number;
