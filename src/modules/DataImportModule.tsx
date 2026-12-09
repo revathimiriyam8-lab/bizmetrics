@@ -18,6 +18,7 @@ import {
 import { DataRow, Dataset, RoleMapping, ValidationReport } from '../types/bizmetrics';
 import { DataTable, TableColumn } from '../components/DataTable';
 
+/** Props for DataImportModule. */
 interface DataImportModuleProps {
   onImportDataset: (dataset: Dataset, goToCleaning?: boolean) => void;
 }
