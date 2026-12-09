@@ -159,6 +159,7 @@ export const DataCleaningModule: React.FC<DataCleaningModuleProps> = ({
 
   // Cleaning state and undo stack management
   // Transformation handlers and row/column operations
+  // CSV export and schema preview helpers
   const safeCol = (val: string) =>
     dataset.columns.some((c) => c.name === val) ? val : dataset.columns[0]?.name || '';
 
