@@ -27,6 +27,7 @@ interface DatasetWorkspaceModuleProps {
   onResetWorkspace: () => void;
 }
 
+/** Local dataset and analysis project management workspace. */
 export const DatasetWorkspaceModule: React.FC<DatasetWorkspaceModuleProps> = ({
   datasets,
   activeDatasetId,
