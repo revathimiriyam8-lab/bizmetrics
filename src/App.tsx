@@ -44,6 +44,7 @@ interface NavGroup {
   }>;
 }
 
+/** Primary navigation structure across all BizMetrics analytical modules. */
 const NAV_GROUPS: NavGroup[] = [
   {
     label: 'Overview',
