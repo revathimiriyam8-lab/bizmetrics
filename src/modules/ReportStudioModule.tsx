@@ -22,6 +22,7 @@ interface ReportStudioModuleProps {
   onSaveReports: (next: SavedReport[]) => void;
 }
 
+/** Selectable KPI metrics for executive report exports. */
 const METRIC_OPTIONS = [
   { id: 'revenue', label: 'Total Revenue' },
   { id: 'expenses', label: 'Total Expenses' },
