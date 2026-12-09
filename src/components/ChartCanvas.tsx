@@ -21,6 +21,7 @@ export const CHART_COLORS = {
   series: ['#146C53', '#6B5B8C', '#2A2D30', '#B4691E', '#3A8E76', '#9584B5', '#7C7467', '#4B5563'],
 };
 
+/** Props for the Chart.js canvas wrapper component. */
 interface ChartCanvasProps {
   config: ChartConfiguration<ChartType>;
   height?: number;
