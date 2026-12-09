@@ -127,6 +127,7 @@ export const DataImportModule: React.FC<DataImportModuleProps> = ({ onImportData
     }));
   }, [columnNames]);
 
+  // File dropzone and schema preview handlers
   const handleSave = (goToCleaning: boolean) => {
     if (!parsedRows || !mappings) return;
     const finalName = datasetName.trim() || `Imported ${sourceType.toUpperCase()} Dataset`;
