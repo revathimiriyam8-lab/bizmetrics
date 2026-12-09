@@ -36,6 +36,7 @@ const COLOR_MAP = {
   charcoal: { primary: CHART_COLORS.charcoal, fill: CHART_COLORS.charcoalFill, text: 'text-[#1E2022]' },
 };
 
+/** Individual configurable dashboard widget card. */
 const WidgetCard: React.FC<{
   widget: DashboardWidget;
   dataset: Dataset | undefined;
