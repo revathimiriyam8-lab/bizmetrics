@@ -92,6 +92,7 @@ function pickWeightedRegion(rand: () => number) {
   return REGIONS[0];
 }
 
+/** Generates the primary multi-year B2B commerce sample dataset. */
 export function createPrimarySampleDataset(): Dataset {
   const rand = mulberry32(20250117);
   const rows: DataRow[] = [];
