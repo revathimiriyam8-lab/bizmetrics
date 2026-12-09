@@ -29,6 +29,7 @@ interface ChartCanvasProps {
   onCanvasReady?: (canvas: HTMLCanvasElement | null) => void;
 }
 
+/** Responsive Chart.js canvas component with lifecycle cleanup. */
 export const ChartCanvas: React.FC<ChartCanvasProps> = ({
   config,
   height = 290,
