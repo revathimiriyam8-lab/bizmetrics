@@ -2,6 +2,7 @@ import { DataRow, Dataset } from '../types/bizmetrics';
 import { buildDatasetFromRows } from './dataframe';
 
 // Seeded PRNG so the bundled local sample datasets are 100% deterministic
+/** Deterministic PRNG for reproducible local sample datasets. */
 function mulberry32(seed: number) {
   let a = seed >>> 0;
   return function () {
