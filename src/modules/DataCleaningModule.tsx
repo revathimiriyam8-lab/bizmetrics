@@ -27,6 +27,7 @@ import {
 import { ColumnType, DataRow, Dataset, RoleMapping, TransformationLog } from '../types/bizmetrics';
 import { DataTable, TableColumn } from '../components/DataTable';
 
+/** Props for DataCleaningModule. */
 interface DataCleaningModuleProps {
   dataset: Dataset;
   onUpdateDataset: (updated: Dataset) => void;
