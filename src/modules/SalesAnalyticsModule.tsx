@@ -12,6 +12,7 @@ import { CHART_COLORS, ChartCanvas } from '../components/ChartCanvas';
 import { KpiItem, MetricStrip } from '../components/MetricStrip';
 import { DataTable, TableColumn } from '../components/DataTable';
 
+/** Props for SalesAnalyticsModule. */
 interface SalesAnalyticsModuleProps {
   dataset: Dataset;
 }
