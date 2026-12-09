@@ -41,6 +41,7 @@ const CHART_OPTIONS = [
   { id: 'forecast', label: '6-Month Statistical Forecast' },
 ];
 
+/** Executive report builder with PDF, CSV, and local draft archive support. */
 export const ReportStudioModule: React.FC<ReportStudioModuleProps> = ({
   dataset,
   reports,
