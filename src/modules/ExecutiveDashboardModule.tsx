@@ -18,6 +18,7 @@ interface ExecutiveDashboardModuleProps {
   onNavigate: (mod: ModuleId) => void;
 }
 
+/** Executive KPI overview, revenue/profit trends, and regional breakdown. */
 export const ExecutiveDashboardModule: React.FC<ExecutiveDashboardModuleProps> = ({
   dataset,
   onNavigate,
