@@ -11,6 +11,7 @@ import {
 import { AnalysisProject, Dataset, ModuleId } from '../types/bizmetrics';
 import { downloadTextFile, exportDatasetToCsv } from '../engine/dataframe';
 
+/** Props for DatasetWorkspaceModule. */
 interface DatasetWorkspaceModuleProps {
   datasets: Dataset[];
   activeDatasetId: string;
