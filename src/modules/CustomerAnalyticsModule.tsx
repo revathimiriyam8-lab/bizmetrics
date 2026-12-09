@@ -16,6 +16,7 @@ interface CustomerAnalyticsModuleProps {
   dataset: Dataset;
 }
 
+/** RFM segmentation, retention cohort, and CLV analytics workspace. */
 export const CustomerAnalyticsModule: React.FC<CustomerAnalyticsModuleProps> = ({ dataset }) => {
   const [selectedSegment, setSelectedSegment] = useState<'ALL' | CustomerSegmentName>('ALL');
 
