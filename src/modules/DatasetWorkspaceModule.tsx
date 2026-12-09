@@ -62,6 +62,7 @@ export const DatasetWorkspaceModule: React.FC<DatasetWorkspaceModuleProps> = ({
     }
   }, [datasets, projects]);
 
+  // Dataset actions and project creation state
   const handleCreateProject = (e: React.FormEvent) => {
     e.preventDefault();
     if (!newProjName.trim()) return;
