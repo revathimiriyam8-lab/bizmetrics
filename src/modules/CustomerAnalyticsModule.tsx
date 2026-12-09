@@ -89,6 +89,7 @@ export const CustomerAnalyticsModule: React.FC<CustomerAnalyticsModuleProps> = (
     [cust.segments]
   );
 
+  // Chart configurations for customer segments and retention
   const frequencyConfig = useMemo<ChartConfiguration<'bar'>>(
     () => ({
       type: 'bar',
