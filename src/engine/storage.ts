@@ -116,6 +116,7 @@ function createDefaultProjects(primary: Dataset, messy: Dataset): AnalysisProjec
   ];
 }
 
+/** Seeds a fresh workspace with sample datasets, dashboards, and projects. */
 export function createInitialWorkspace(): WorkspaceState {
   const primary = createPrimarySampleDataset();
   const messy = createMessySampleDataset();
