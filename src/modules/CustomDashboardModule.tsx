@@ -322,6 +322,7 @@ export const CustomDashboardModule: React.FC<CustomDashboardModuleProps> = ({
     setSavedToast(`Added "${widget.title}" and saved layout.`);
   };
 
+  // Dashboard layout and widget builder controls
   const handleMoveWidget = (idx: number, dir: -1 | 1) => {
     updateActiveDashboard((d) => {
       const arr = [...d.widgets];
