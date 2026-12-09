@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import Chart from 'chart.js/auto';
 import type { ChartConfiguration, ChartType } from 'chart.js';
 
+/** Editorial chart color palette and grid/tick tokens. */
 export const CHART_COLORS = {
   emerald: '#146C53',
   emeraldLight: '#1D8A6B',
