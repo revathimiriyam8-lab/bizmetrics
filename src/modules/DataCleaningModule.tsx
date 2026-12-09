@@ -157,6 +157,7 @@ export const DataCleaningModule: React.FC<DataCleaningModuleProps> = ({
     { id: 'transform', label: 'Transform Values' },
   ];
 
+  // Cleaning state and undo stack management
   const safeCol = (val: string) =>
     dataset.columns.some((c) => c.name === val) ? val : dataset.columns[0]?.name || '';
 
