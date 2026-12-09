@@ -111,6 +111,7 @@ const MODULE_DIRECTORY: Array<{
   },
 ];
 
+/** Landing overview with live ledger snapshot chart and module directory. */
 export const LandingPageModule: React.FC<LandingPageModuleProps> = ({
   dataset,
   datasetCount,
