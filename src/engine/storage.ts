@@ -9,6 +9,7 @@ const STORAGE_KEYS = {
   PROJECTS: 'bizmetrics_projects_v1',
 };
 
+/** Persisted local-first workspace state stored in browser localStorage. */
 export interface WorkspaceState {
   datasets: Dataset[];
   activeDatasetId: string;
