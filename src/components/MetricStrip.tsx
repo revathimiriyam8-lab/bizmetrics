@@ -16,6 +16,7 @@ interface MetricStripProps {
   columns?: 3 | 4 | 5;
 }
 
+/** Horizontal KPI summary strip with trend indicators and tone accents. */
 export const MetricStrip: React.FC<MetricStripProps> = ({ items, columns = 4 }) => {
   const gridClass =
     columns === 5
