@@ -457,3 +457,4 @@ export const ForecastingLabModule: React.FC<ForecastingLabModuleProps> = ({ data
     </div>
   );
 };
+// End of ForecastingLabModule
