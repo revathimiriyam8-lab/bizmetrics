@@ -21,6 +21,7 @@ interface DataTableProps<T extends Record<string, unknown>> {
   emptyMessage?: string;
 }
 
+/** Searchable, sortable, paginated data table for dense analytical grids. */
 export function DataTable<T extends Record<string, unknown>>({
   columns,
   rows,
