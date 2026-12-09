@@ -181,6 +181,7 @@ export const CustomerAnalyticsModule: React.FC<CustomerAnalyticsModuleProps> = (
     [cust.retentionCurve]
   );
 
+  // Customer KPIs and account table configuration
   const columns: TableColumn<Record<string, unknown>>[] = [
     { key: 'customer', label: 'Customer Account' },
     { key: 'segment', label: 'RFM Segment' },
