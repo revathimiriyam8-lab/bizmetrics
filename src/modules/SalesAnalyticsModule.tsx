@@ -17,6 +17,7 @@ interface SalesAnalyticsModuleProps {
   dataset: Dataset;
 }
 
+/** Product, category, region, and channel sales breakdown module. */
 export const SalesAnalyticsModule: React.FC<SalesAnalyticsModuleProps> = ({ dataset }) => {
   const [regionFilter, setRegionFilter] = useState<string>('ALL');
   const [categoryFilter, setCategoryFilter] = useState<string>('ALL');
