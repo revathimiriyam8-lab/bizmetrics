@@ -1,24 +1,65 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# BizMetrics
 
-# BizMetrics — Local-First Business Intelligence
+A local-first business intelligence and analytics workspace.
 
-## Run and deploy your AI Studio app
+## Overview
 
-This contains everything you need to run your app locally.
+BizMetrics helps users import business datasets, explore key performance indicators, analyze trends, create visualizations, and prepare reports.
 
-View your app in AI Studio: https://ai.studio/apps/c58d9c32-95af-4183-be31-1428c07207a7
+## Features
 
-## Run Locally
+- Business analytics dashboard.
+- KPI monitoring.
+- CSV and JSON import.
+- Dataset preview.
+- Data filtering and preparation.
+- Sales performance analysis.
+- Revenue and expense summaries.
+- Customer analysis.
+- Interactive charts.
+- Trend comparisons.
+- Forecasting tools where supported.
+- PDF and CSV reporting.
 
-**Prerequisites:**  Node.js
+## Technology Stack
 
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS 4
+- Chart.js
+- PapaParse
+- jsPDF
+- jsPDF-AutoTable
+- Node.js and Express
+- Motion
+- Lucide React
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Installation
 
-4. Build for production: `npm run build`
+```bash
+git clone https://github.com/revathimiriyam8-lab/bizmetrics.git
+cd bizmetrics
+npm install
+npm run dev
+```
+
+## Development Commands
+
+```bash
+npm run build
+npm run preview
+npm run lint
+```
+
+## Workflow
+
+Import a dataset, inspect its structure, prepare the data, select business metrics, create charts, analyze performance, and export reports.
+
+## Data Quality
+
+Check missing values, duplicate records, currency units, date ranges, and column meanings before interpreting results. Forecasts should be treated as estimates rather than guarantees.
+
+## License
+
+This project is distributed under the MIT license. See the repository's `LICENSE` file for details.
